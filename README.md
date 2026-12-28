@@ -4,9 +4,19 @@ A mod of the 1984 Spectrum game Gun Fight for the ZX Spectrum Next. Two players 
 
 <img src="docs/screenshots/title.png" width="320" height="256" alt="The title"> <img src="docs/screenshots/desert.png" width="320" height="256" alt="Level 1: player one fires"> <img src="docs/screenshots/cowboy-inn.png" width="320" height="256" alt="Level 8: the inn">
 
-## Run it
+## Get the game
 
-Copy `GunFight.nex` to a folder on the SD card and open it in the NextZXOS Browser. The first run downloads the original tape file through the Next's WiFi and saves it as `Gun Fight.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
+The game is on SPUN, the Next's package manager: [Gun Fight Enhancer](https://spun.nextbestnetwork.com/catalogue/z8ska0). On a Next with SPUN:
+
+```
+.spun get z8ska0
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/z8ska0/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/gun_fight](https://www.stalepixels.com/dev/spooge/gun_fight/).
+
+## Start it
+
+Open `GunFight.nex` in the NextZXOS Browser. The first run downloads the original tape file through the Next's WiFi and saves it as `Gun Fight.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 ## Play
 
