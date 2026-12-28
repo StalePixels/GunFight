@@ -1,0 +1,27 @@
+{
+ "regions": [
+  {"name": "tape", "page": 48, "first": "0x0000",
+   "pieces": [{"file": 1, "offset": 0, "length": 8800}]}
+ ],
+ "groups": [
+  {"name": "tape", "region": "tape", "page": 50, "pages": 2, "pictures": ["men", "field"]}
+ ],
+ "sets": [
+  {"name": "men", "first": 0, "count": 64},
+  {"name": "field", "first": 128, "count": 16}
+ ],
+ "pictures": [
+  {"id": "men/one", "region": "tape", "address": 390, "kind": "font", "width_bytes": 1, "height": 8, "count": 40, "sets": ["men"]},
+  {"id": "men/one-step", "region": "tape", "address": 390, "kind": "font", "width_bytes": 1, "height": 8, "count": 40, "sets": ["men"]},
+  {"id": "men/two", "region": "tape", "address": 390, "kind": "font", "width_bytes": 1, "height": 8, "count": 40, "sets": ["men"]},
+  {"id": "men/two-step", "region": "tape", "address": 390, "kind": "font", "width_bytes": 1, "height": 8, "count": 40, "sets": ["men"]},
+  {"id": "men/guns", "region": "tape", "address": 1097, "kind": "font", "width_bytes": 1, "height": 8, "count": 6, "sets": ["men"]},
+  {"id": "field/all", "region": "tape", "address": 1033, "kind": "font", "width_bytes": 1, "height": 8, "count": 21, "sets": ["field"]},
+  {"id": "field/wheel", "region": "tape", "address": 1049, "kind": "font", "width_bytes": 1, "height": 8, "count": 1, "sets": ["field"]},
+  {"id": "field/plank", "region": "tape", "address": 1049, "kind": "font", "width_bytes": 1, "height": 8, "count": 1, "sets": ["field"]}
+ ],
+ "data": [
+  {"id": "code", "region": "tape", "address": 390, "length": 618},
+  {"id": "basic", "region": "tape", "address": 1226, "length": 7572}
+ ]
+}
